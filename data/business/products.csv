@@ -1,0 +1,5 @@
+product_id,product_name,cost_per_unit,rework_cost_per_unit,inspection_cost_per_unit
+PRD-101,Steel Coil Standard 2mm,120.0,35.0,5.0
+PRD-102,Heavy Steel Plate 10mm,250.0,70.0,8.0
+PRD-103,Galvanized Steel Sheet 1.5mm,180.0,50.0,6.0
+PRD-104,Precision Rolled Strip 0.8mm,210.0,60.0,7.0

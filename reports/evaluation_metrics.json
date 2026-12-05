@@ -1,0 +1,178 @@
+{
+  "device": "cpu",
+  "test_split_size": 270,
+  "classes": [
+    "crazing",
+    "inclusion",
+    "patches",
+    "pitted_surface",
+    "rolled-in_scale",
+    "scratches"
+  ],
+  "models": {
+    "baseline_cnn": {
+      "name": "CustomCNN (Baseline)",
+      "test_loss": 0.452,
+      "accuracy": 0.8222,
+      "weighted_precision": 0.826,
+      "weighted_recall": 0.8222,
+      "weighted_f1": 0.8209,
+      "macro_f1": 0.8209,
+      "latency_ms_per_image": 12.27,
+      "per_class_f1": {
+        "crazing": 0.88,
+        "inclusion": 0.7158,
+        "patches": 0.8095,
+        "pitted_surface": 0.7294,
+        "rolled-in_scale": 1.0,
+        "scratches": 0.7907
+      },
+      "confusion_matrix": [
+        [
+          44,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          34,
+          0,
+          9,
+          0,
+          2
+        ],
+        [
+          11,
+          0,
+          34,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          4,
+          31,
+          0,
+          5
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          45,
+          0
+        ],
+        [
+          0,
+          11,
+          0,
+          0,
+          0,
+          34
+        ]
+      ]
+    },
+    "transfer_resnet18": {
+      "name": "ResNet18 (Transfer Learning)",
+      "test_loss": 0.0402,
+      "accuracy": 0.9963,
+      "weighted_precision": 0.9964,
+      "weighted_recall": 0.9963,
+      "weighted_f1": 0.9963,
+      "macro_f1": 0.9963,
+      "latency_ms_per_image": 16.34,
+      "per_class_f1": {
+        "crazing": 1.0,
+        "inclusion": 0.989,
+        "patches": 1.0,
+        "pitted_surface": 0.9888,
+        "rolled-in_scale": 1.0,
+        "scratches": 1.0
+      },
+      "confusion_matrix": [
+        [
+          45,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          45,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          45,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          44,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          45,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          45
+        ]
+      ]
+    }
+  },
+  "manufacturing_business_analytics": {
+    "total_production_runs": 1500,
+    "total_units_produced": 523143,
+    "total_units_inspected": 77902,
+    "total_defective_units": 1435,
+    "overall_defect_rate_pct": 1.84,
+    "grand_total_quality_cost_usd": 218199.17,
+    "scrap_cost_usd": 115080.0,
+    "rework_cost_usd": 44370.0,
+    "downtime_cost_usd": 9579.17,
+    "inspection_cost_usd": 49170.0,
+    "highest_risk_machine": {
+      "machine_id": "MCH-003",
+      "machine_name": "Finishing Line C (High Risk)",
+      "total_runs": 379,
+      "units_produced": 132785,
+      "inspection_units": 19915,
+      "defective_units": 667,
+      "defect_rate_pct": 3.35
+    },
+    "top_cost_defect": {
+      "defect_type": "Pitted Surface",
+      "occurrences": 43,
+      "scrap_units": 171,
+      "rework_units": 250,
+      "direct_cost_usd": 62537.5
+    }
+  }
+}

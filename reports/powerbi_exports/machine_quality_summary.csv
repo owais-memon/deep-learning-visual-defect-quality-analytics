@@ -1,0 +1,6 @@
+machine_id,machine_name,total_runs,units_produced,inspection_units,defective_units,defect_rate_pct
+MCH-001,Hot Rolling Mill A,302,105226,15424,149,0.97
+MCH-002,Cold Rolling Mill B,318,110086,16595,263,1.58
+MCH-003,Finishing Line C (High Risk),379,132785,19915,667,3.35
+MCH-004,Galvanizing Line D,283,98675,14589,198,1.36
+MCH-005,Slitting Line E,218,76371,11379,158,1.39

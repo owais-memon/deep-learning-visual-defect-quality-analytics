@@ -1,0 +1,7 @@
+defect_type,occurrences,scrap_units,rework_units,direct_cost_usd
+Pitted Surface,43,171,250,62537.5
+Scratches,32,158,172,51051.0
+Rolled-in Scale,24,138,154,45965.67
+Crazing,19,69,92,24953.17
+Patches,16,46,94,20657.33
+Inclusion,12,23,68,13034.5

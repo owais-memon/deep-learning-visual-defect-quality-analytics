@@ -1,0 +1,6 @@
+machine_id,machine_name,machine_type,installation_date,location,downtime_cost_per_hour
+MCH-001,Hot Rolling Mill A,Hot Rolling,2020-03-15,Zone 1,500.0
+MCH-002,Cold Rolling Mill B,Cold Rolling,2021-06-20,Zone 1,450.0
+MCH-003,Finishing Line C (High Risk),Finishing,2018-11-05,Zone 2,600.0
+MCH-004,Galvanizing Line D,Coating,2022-01-10,Zone 2,550.0
+MCH-005,Slitting Line E,Cutting,2019-08-22,Zone 3,400.0
