@@ -1,17 +1,17 @@
-# AI-Powered Manufacturing Quality Analytics & Cost Optimization
+# Deep Learning Visual Surface Defect Detection & Quality Cost Analytics Platform
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.10](https://img.shields.io/badge/Python-3.10-blue.svg)]()
 [![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-EE4C2C.svg)]()
 
-An end-to-end industrial quality inspection and Cost-of-Quality (COQ) analytics system combining **PyTorch deep-learning steel surface defect classification (NEU-DET, ResNet18 achieving `99.63%` held-out accuracy vs `82.22%` CustomCNN baseline)** with a **6-table relational manufacturing schema**, **SQL analytics**, **Power BI export aggregates**, and an **interactive Streamlit inspection portal**.
+A generalizable industrial deep-learning visual inspection and Cost-of-Quality (COQ) analytics system combining **domain-adaptable PyTorch CNN / Transfer Learning defect classification** (benchmarked on **NEU-DET**, achieving **`99.63%`** ResNet18 vs **`82.22%`** CustomCNN baseline accuracy) with a **6-table relational manufacturing schema**, **SQL analytics**, **Power BI export aggregates**, and an **interactive Streamlit inspection portal**.
 
 ---
 
 ## Project Overview
-In steel rolling and finishing lines, surface defects trigger scrap losses, rework labor, and unplanned line downtime. This repository bridges computer vision and operational financial analytics:
+Automated visual defect classification is critical across manufacturing quality control—whether inspecting rolled steel, PCB solder joints, textiles, glass, or machined metal—because undetected defects drive scrap loss, rework labor, and machine downtime. While benchmarked on the **NEU-DET** steel surface dataset, the PyTorch training and preprocessing pipeline (`src/preprocessing.py`, `src/model.py`, `src/train.py`) accepts any folder-organized labeled image dataset (`<class_name>/*.bmp|*.jpg|*.png`) and bridges predictions to operational financials:
 
-1. **AI Visual Inspection Layer (`src/model.py`, `app/inference.py`):** Evaluates a scratch-trained **CustomCNN** baseline against transfer-learned **ResNet18** across 6 steel defect categories (`crazing`, `inclusion`, `patches`, `pitted_surface`, `rolled-in_scale`, `scratches`).
+1. **Generalizable Deep Learning Visual Inspection Layer (`src/model.py`, `app/inference.py`):** Evaluates a scratch-trained **CustomCNN** baseline against transfer-learned **ResNet18** across 6 defect classes (`crazing`, `inclusion`, `patches`, `pitted_surface`, `rolled-in_scale`, `scratches` in the NEU-DET benchmark) and is readily retrainable on custom plant defect taxonomies.
 2. **Operational & Financial Analytics Layer (`src/data_generation.py`, `sql/`):** Joins AI defect taxonomy with **1,500 production runs**, machine risk profiles, and unit economics (`$218,199.17` simulated COQ) to prioritize high-ROI engineering interventions.
 
 > [!NOTE]
